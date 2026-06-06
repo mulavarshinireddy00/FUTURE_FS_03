@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maska Café</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+</head>
+<body>
+
+<nav>
+    <h1>☕ Maska Café</h1>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <h2>Fresh Coffee & Chai Everyday</h2>
+        <p>Enjoy Coffee, Tea, Milkshakes and Snacks.</p>
+        <a href="#menu" class="btn">View Menu</a>
+    </div>
+
+</section>
+
+<section id="about" class="about">
+
+    <h2>About Us</h2>
+
+    <p>
+        Welcome to Maska Café. We serve delicious coffee,
+        tea, chai, milkshakes and tasty biscuits in a cozy atmosphere.
+    </p>
+
+</section>
+
+<section id="menu" class="menu">
+
+    <h2>Our Menu</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Cappuccino">
+            <h3>☕ Cappuccino</h3>
+            <p>₹149</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.pexels.com/photos/312418/pexels-photo-312418.jpeg" alt="Latte">
+            <h3>☕ Latte</h3>
+            <p>₹159</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1571934811356-5cc061b6821f" alt="Masala Chai">
+            <h3>🍵 Masala Chai</h3>
+            <p>₹49</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699" alt="Chocolate Shake">
+            <h3>🥤 Chocolate Shake</h3>
+            <p>₹149</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e" alt="Cookies">
+            <h3>🍪 Butter Biscuit</h3>
+            <p>₹39</p>
+        </div>
+
+    </div>
+
+</section>
+<section id="contact" class="contact">
+
+    <h2>Contact Us</h2>
+
+    <input type="text" id="name" placeholder="Your Name" required>
+
+    <input type="email" id="email" placeholder="Your Email" required>
+
+    <textarea id="message" placeholder="Your Message" required></textarea>
+
+    <button onclick="sendMail()">Send Message</button>
+
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+<footer>
+
+    <p>© 2026 Maska Café | All Rights Reserved</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
